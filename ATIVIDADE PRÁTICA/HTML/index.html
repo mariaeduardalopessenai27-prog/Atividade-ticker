@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Teste Ticker</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+
+    <div class="container"> <h2>Gerador de Ticker</h2>
+        
+        <label>Nome Completo</label>
+        <input type="text" id="nomeUsuario" placeholder="Nome...">
+        
+        <label>Urgência</label>
+        <select id="nivelUrgencia">
+            <option value="Alta">Alta</option>
+            <option value="Média">Média</option>
+            <option value="Baixa">Baixa</option>
+        </select>
+
+        <button onclick="gerarTicker()">Gerar</button>
+
+        <div id="resultado"></div> </div>
+
+    <script src="../JavaScript/script.js"></script>
+    <link rel="stylesheet" href="style.css">
+</body>
+</html>
